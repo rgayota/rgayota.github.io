@@ -1,0 +1,930 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>可怜的社畜_职场自救实录_打工人减压指南</title>
+<meta name="description" content="可怜的社畜也有出路：职场自救实录、打工人减压指南、通勤与加班生存技巧，帮你在高压职场里找回节奏与尊严。">
+<meta name="keywords" content="可怜的社畜,职场自救,打工人减压,社畜生存指南,加班,通勤,职场情绪">
+<link rel="canonical" href="https://www.kelian-desheuji.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="可怜的社畜_职场自救实录_打工人减压指南">
+<meta property="og:description" content="可怜的社畜也有出路：职场自救实录、打工人减压指南、通勤与加班生存技巧，帮你在高压职场里找回节奏与尊严。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-dark:#1d3f61;
+  --brand-light:#e8f0f8;
+  --accent:#e07a4f;
+  --accent-soft:#fdf0e9;
+  --ink:#1c2833;
+  --ink-2:#3c4c5c;
+  --ink-3:#66798c;
+  --line:#d9e3ec;
+  --bg:#f6f9fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,63,97,.10);
+  --shadow-hover:0 14px 34px rgba(31,63,97,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.9rem + .25vw,1.06rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* 顶部提示条 */
+.topbar{
+  background:var(--brand-dark);color:#dce8f4;font-size:.82rem;
+  padding:.4rem 0;text-align:center;letter-spacing:.02em;
+}
+.topbar strong{color:#ffd9c4}
+
+/* 头部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{font-size:clamp(1.05rem,1rem + .6vw,1.4rem);font-weight:800;color:var(--brand-dark);letter-spacing:.02em;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));flex:none}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  padding:.45rem .85rem;border-radius:10px;font-size:.9rem;
+}
+.nav{display:flex;gap:.35rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.4rem .7rem;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  text-decoration:none;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 88% -10%,rgba(224,122,79,.18),transparent 62%),
+    radial-gradient(900px 400px at 6% 8%,rgba(47,93,138,.16),transparent 60%),
+    linear-gradient(170deg,#eef5fb 0%,#f7fafd 60%,#f6f9fc 100%);
+  padding:clamp(2.4rem,5vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#b4501f;
+  border:1px solid #f3cdb8;border-radius:999px;padding:.25rem .85rem;font-size:.8rem;font-weight:700;
+  letter-spacing:.05em;
+}
+h1{
+  font-size:clamp(1.7rem,1.2rem + 2.4vw,2.9rem);line-height:1.28;margin:.8rem 0 .9rem;
+  color:var(--brand-dark);letter-spacing:.01em;
+}
+h1 em{font-style:normal;color:var(--accent);position:relative;white-space:nowrap}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.98rem,.94rem + .35vw,1.12rem);margin:0 0 1.3rem;max-width:36em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;border-radius:12px;
+  padding:.68rem 1.25rem;font-weight:700;font-size:.95rem;text-decoration:none;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(47,93,138,.28)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 10px 24px rgba(47,93,138,.34);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover,.btn-ghost:focus{border-color:var(--brand);background:var(--brand-light);text-decoration:none;transform:translateY(-2px);color:var(--brand-dark)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:.4rem}
+.hero-stats div{min-width:92px}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-3)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-badge .pulse{width:9px;height:9px;border-radius:50%;background:#2e9e6b;box-shadow:0 0 0 4px rgba(46,158,107,.18)}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,4.5vw,4rem) 0}
+.sec-head{max-width:52rem;margin-bottom:clamp(1.2rem,2.5vw,2rem)}
+.sec-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,1.1rem + 1.1vw,2rem);color:var(--brand-dark);margin:.35rem 0 .7rem;line-height:1.35}
+h3{font-size:clamp(1.02rem,.98rem + .3vw,1.18rem);color:var(--brand-dark);margin:0 0 .5rem;line-height:1.45}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(1rem,2vw,1.5rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#bcd0e2}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:var(--brand-light);color:var(--brand-dark);flex:none;
+}
+.card .tagline{font-size:.78rem;color:var(--ink-3);letter-spacing:.06em}
+
+/* 筛选区 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem .95rem;font-size:.86rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 14px rgba(47,93,138,.24)}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;min-width:min(260px,100%);
+}
+.search-box input{border:0;outline:0;background:transparent;font-size:.9rem;color:var(--ink);width:100%}
+.search-box span{color:var(--ink-3);font-size:.95rem}
+.result-note{font-size:.85rem;color:var(--ink-3);margin-bottom:1rem}
+
+/* 故事列表 */
+.story-list{display:grid;gap:clamp(1rem,2vw,1.4rem);grid-template-columns:repeat(2,1fr)}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.story:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.story img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.story .body{padding:1.05rem 1.15rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.story .meta{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;font-size:.78rem;color:var(--ink-3)}
+.pill{background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.1rem .6rem;font-weight:700}
+.story p{color:var(--ink-2);font-size:.93rem;margin:0}
+.story .acts{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.35rem;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.3rem .7rem;font-size:.83rem;font-weight:600;display:inline-flex;gap:.35rem;align-items:center;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:var(--accent-soft);border-color:#f0c3a8;color:#b4501f}
+.act.saved{background:var(--brand-light);border-color:#b9d2e8;color:var(--brand-dark)}
+.act small{font-size:.78rem;opacity:.85}
+
+/* 数据/列表 */
+.fact-list{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+.fact-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;
+  display:flex;gap:.8rem;align-items:flex-start;color:var(--ink-2);font-size:.94rem;
+}
+.fact-list li b{color:var(--brand-dark)}
+.fact-list .num{color:var(--accent);font-weight:800;font-size:.95rem;flex:none}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.4rem;border-left:2px solid var(--line);display:grid;gap:1.15rem}
+.timeline .item{position:relative}
+.timeline .item::before{
+  content:"";position:absolute;left:-1.85rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-light);
+}
+.timeline .item h3{margin-bottom:.25rem}
+.timeline .item p{margin:0;color:var(--ink-2);font-size:.93rem}
+.timeline .item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;font-size:.97rem;
+  list-style:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq summary:hover{background:var(--brand-light)}
+.faq .ans{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+
+/* 互动条 */
+.action-strip{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#eaf2fa;
+  border-radius:20px;padding:clamp(1.3rem,3vw,2.2rem);display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.4rem;align-items:center;
+}
+.action-strip h2{color:#fff;margin-top:0}
+.action-strip p{margin:.4rem 0 1rem;color:#cfe0ef}
+.strip-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+.btn-light{background:#fff;color:var(--brand-dark)}
+.btn-light:hover{background:#eaf2fa;color:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-outline:hover{background:rgba(255,255,255,.12);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.strip-stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:1.1rem}
+.strip-stat b{display:block;font-size:1.6rem;color:#ffd9c4}
+.strip-stat span{font-size:.85rem;color:#cfe0ef}
+
+/* 页脚 */
+.site-footer{background:#16283a;color:#b9c9d8;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#b9c9d8;font-size:.9rem;display:block;padding:.16rem 0}
+.site-footer a:hover{color:#ffd9c4}
+.site-footer p{font-size:.89rem;color:#9fb3c5;margin:.4rem 0 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8ea4b8}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow-hover);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Toast / 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16283a;color:#fff;padding:.65rem 1.15rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .28s;z-index:80;box-shadow:var(--shadow-hover);
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(22,40,58,.55);display:grid;place-items:center;padding:1rem;
+  opacity:0;pointer-events:none;transition:opacity .25s;z-index:90;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.5rem 1.4rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);transform:translateY(12px);transition:transform .25s;
+}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{margin:0 0 .4rem}
+.modal-card p{color:var(--ink-2);font-size:.93rem;margin:.4rem 0 1rem}
+.modal-card label{display:block;font-size:.85rem;font-weight:700;color:var(--ink-2);margin:.6rem 0 .25rem}
+.modal-card input,.modal-card textarea,.modal-card select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:#fff;
+}
+.modal-card textarea{min-height:88px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{order:-1;max-width:560px}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .action-strip{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .9rem 1rem;
+    flex-direction:column;gap:.2rem;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .7rem}
+  .site-header .nav-row{position:relative}
+  .g3,.g2,.story-list{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .hero-badge{left:8px;bottom:-10px}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .topbar{font-size:.76rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">2026 年 12 月更新 · <strong>可怜的社畜</strong>自救手册开放第 12 期，新增通勤降噪与加班后修复指南</div>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="可怜的社畜 首页"><span class="dot" aria-hidden="true"></span>可怜的社畜</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#stories" class="nav-link">自救实录</a>
+      <a href="#guide" class="nav-link">减压指南</a>
+      <a href="#data" class="nav-link">数据观察</a>
+      <a href="#timeline" class="nav-link">职场日历</a>
+      <a href="#faq" class="nav-link">常见问题</a>
+      <a href="#join" class="nav-link">投稿入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">打工人生存观察站</span>
+        <h1>可怜的社畜，<em>也有</em>属于自己的活法</h1>
+        <p class="lead">这里不做鸡汤，也不制造焦虑。我们把真实的加班夜晚、漫长的通勤、说不出口的委屈，整理成可以照着做的自救清单，让每一个可怜的社畜在高压职场里找回节奏、睡眠与尊严。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#stories">看自救实录</a>
+          <a class="btn btn-ghost" href="#guide">领取减压指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>186</b><span>篇真实自救记录</span></div>
+          <div><b>42</b><span>条可执行减压法</span></div>
+          <div><b>9.4 万</b><span>次打工人生存打卡</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1000&q=70" alt="加班的夜晚，可怜的社畜在工位上整理待办清单与咖啡杯" loading="eager">
+        <figcaption class="hero-badge"><span class="pulse" aria-hidden="true"></span>本周 3,218 位打工人在线自救</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 三大困境 -->
+  <section class="alt" id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Survive</span>
+        <h2>可怜的社畜，最常卡在三件事上</h2>
+        <p>时间被切碎、情绪被消耗、身体被透支。我们把这些高频困境拆成了三张可操作的清单，随时翻、随时用。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="ico" aria-hidden="true">⏱</span>
+          <span class="tagline">时间管理</span>
+          <h3>被会议切碎的一天</h3>
+          <p>九点坐下、十一点才回第一封邮件。把日程切成 90 分钟的整块，前 20 分钟只做最不想做的那件事，一天里最贵的注意力就不会被轻易借走。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">🌙</span>
+          <span class="tagline">情绪修复</span>
+          <h3>下班后仍然在“下班”</h3>
+          <p>可怜的不是加班本身，是脑子停不下来。设一个固定的“下班仪式”：换衣服、洗杯子、走十分钟路，用身体动作告诉大脑，今天的工作已经结束。</p>
+        </article>
+        <article class="card">
+          <span class="ico" aria-hidden="true">🫀</span>
+          <span class="tagline">身体续航</span>
+          <h3>久坐十小时的代价</h3>
+          <p>每 45 分钟起身两分钟，比周末一次猛练更管用。午饭别在工位吃，哪怕站着吃、走着喝，腰和眼睛都会感谢这位可怜的社畜。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 故事 + 筛选 -->
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Real Stories</span>
+        <h2>自救实录：他们把可怜的社畜活成了动词</h2>
+        <p>下图筛选标签可以按场景浏览，也可以直接搜索关键词。每条故事都附有点赞与收藏，方便你存着慢慢看。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="故事筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="通勤">通勤</button>
+        <button class="chip" data-filter="加班">加班</button>
+        <button class="chip" data-filter="情绪">情绪</button>
+        <button class="chip" data-filter="离职">离职</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索：地铁、加班、副业……" aria-label="搜索自救实录">
+        </label>
+      </div>
+      <p class="result-note" id="resultNote">共 6 条记录，显示全部</p>
+
+      <div class="story-list" id="storyList">
+        <article class="story" data-tags="通勤 情绪" data-title="地铁六号线上的降噪自救">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="早高峰地铁车厢里，可怜的社畜戴着降噪耳机闭目休息" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">通勤</span><span>11 分钟阅读</span><span>·</span><span>2026-11-18</span></div>
+            <h3>地铁六号线上的降噪自救</h3>
+            <p>小林每天花 96 分钟在通勤上，直到她把自己的车厢时间改成“只属于自己的 40 分钟”：降噪耳机、纸质书、不回复任何工作消息。可怜的社畜不是没有选择，是没人为这段时间划边界。</p>
+            <div class="acts">
+              <button class="act like" data-count="128">♥ <span>128</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="加班" data-title="把加班变成可兑换的筹码">
+          <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=70" alt="夜晚亮着灯的办公室，可怜的社畜在记录加班时长与调休余额" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">加班</span><span>9 分钟阅读</span><span>·</span><span>2026-11-05</span></div>
+            <h3>把加班变成可兑换的筹码</h3>
+            <p>阿岳做了一张“加班台账”：每次晚走都记下原因、时长与对应产出。三个月后，他拿着这张表谈到了两个调休日和一次调岗。数据不会让可怜的社畜变轻松，但能让他不再白熬。</p>
+            <div class="acts">
+              <button class="act like" data-count="214">♥ <span>214</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="情绪 通勤" data-title="在楼道里哭完再进家门的人">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="下班后的楼梯间，一位可怜的社畜坐着平复情绪" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">情绪</span><span>7 分钟阅读</span><span>·</span><span>2026-10-27</span></div>
+            <h3>在楼道里哭完再进家门的人</h3>
+            <p>她说自己不是不想回家，是不想把一身愤怒倒给家人。后来她在楼梯间养成了一个习惯：深呼吸三十秒，把今天最糟糕的一句话写在手机备忘录里，然后删掉。</p>
+            <div class="acts">
+              <button class="act like" data-count="342">♥ <span>342</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="离职 情绪" data-title="裸辞前，她做了三件准备">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="餐桌上摊开的简历、账单与存款记录，可怜的社畜正在做离职准备" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">离职</span><span>12 分钟阅读</span><span>·</span><span>2026-10-09</span></div>
+            <h3>裸辞前，她做了三件准备</h3>
+            <p>存款够撑六个月、把简历交给两位前同事过目、列出一份“绝不再去的三类公司”。她说，可怜的社畜最怕的是把离职当逃跑，而准备充分之后的离开，才叫选择。</p>
+            <div class="acts">
+              <button class="act like" data-count="176">♥ <span>176</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="加班 通勤" data-title="夜班公交司机的提醒">
+          <img src="https://images.unsplash.com/photo-1519003722824-194d4455a60c?auto=format&fit=crop&w=900&q=70" alt="末班公交车窗外的城市夜景，可怜的社畜靠在座位上小憩" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">通勤</span><span>8 分钟阅读</span><span>·</span><span>2026-09-21</span></div>
+            <h3>夜班公交司机的提醒</h3>
+            <p>末班车司机老周说，他见过太多可怜的社畜在车上补觉补到终点站。他提醒年轻人：包里常备一件外套和一个充电宝，别让自己连回家的路都走得那么狼狈。</p>
+            <div class="acts">
+              <button class="act like" data-count="97">♥ <span>97</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-tags="情绪" data-title="下班后的四十分钟副业">
+          <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=900&q=70" alt="一台笔记本电脑与笔记本，可怜的社畜在记录下班后的副业收入" loading="lazy">
+          <div class="body">
+            <div class="meta"><span class="pill">情绪</span><span>10 分钟阅读</span><span>·</span><span>2026-09-04</span></div>
+            <h3>下班后的四十分钟副业</h3>
+            <p>小周把爱好做成了副业，不是为了发财，是为了让自己知道“我除了这份工作还有别的”。对可怜的社畜来说，一点与自己相关的小收入，比任何鼓励都真实。</p>
+            <div class="acts">
+              <button class="act like" data-count="263">♥ <span>263</span></button>
+              <button class="act save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据观察 -->
+  <section class="alt" id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Observation</span>
+        <h2>数据观察：可怜的社畜都在经历什么</h2>
+        <p>来自站内年度问卷的整理结果，样本覆盖互联网、制造业、教育、服务业与自由职业人群，仅反映受访者体感，供参考与自我对照。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <ul class="fact-list">
+            <li><span class="num">01</span><span>平均每周隐性加班 <b>7.6 小时</b>，其中约四成发生在回家之后的线上沟通。</span></li>
+            <li><span class="num">02</span><span>超过 <b>六成</b> 的受访者承认会在通勤路上处理工作消息，可怜的社畜连路上都不属于自己。</span></li>
+            <li><span class="num">03</span><span>当日工作结束后的情绪余波平均持续 <b>2 小时 18 分钟</b>，直接影响睡眠入睡速度。</span></li>
+            <li><span class="num">04</span><span>采用“下班仪式”的人群中，<b>七成以上</b> 表示睡前放松速度明显变快。</span></li>
+            <li><span class="num">05</span><span>坚持记录加班台账的受访者，在谈调休与调岗时获得明确回应的比例高出 <b>约三成</b>。</span></li>
+          </ul>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <span class="ico" aria-hidden="true">📊</span>
+            <h3>为什么“可怜的社畜”成了一个共同称谓</h3>
+            <p>它不是抱怨，是一种互相确认。当越来越多人用这个词描述自己，说明问题早已不是个人效率，而是工作与生活的边界被反复压缩。承认它，往往是改变的第一步。</p>
+          </article>
+          <article class="card">
+            <span class="ico" aria-hidden="true">🧭</span>
+            <h3>先分诊，再行动</h3>
+            <p>先判断自己卡在时间、情绪还是身体：时间问题靠排期，情绪问题靠边界，身体问题靠微运动。找错方向，越用力越像可怜的社畜在原地打转。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 职场日历 -->
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Calendar</span>
+        <h2>职场日历：这一年，可怜的社畜该提前准备什么</h2>
+        <p>把可能的高压节点提前标出来，比临时硬扛更省力。以下节点按往年规律整理，具体以实际通知为准。</p>
+      </div>
+      <div class="timeline">
+        <div class="item">
+          <time datetime="2026-12-03">2026-12-03 · 年末冲刺启动</time>
+          <h3>年度收尾与复盘高峰</h3>
+          <p>建议把年度复盘拆成“成果、证据、下一步”三段，每段不超五行。可怜的社畜最容易被年终总结写成流水账，提前准备能少熬三个夜。</p>
+        </div>
+        <div class="item">
+          <time datetime="2026-12-20">2026-12-20 · 调休与年假清点</time>
+          <h3>把没休完的假变成可谈判的余地</h3>
+          <p>整理剩余年假与调休余额，提前和主管沟通过年排班。不要等到放假前一天才开口，那时候开口的人，往往只能接受安排。</p>
+        </div>
+        <div class="item">
+          <time datetime="2027-01-10">2027-01-10 · 春节前加班高峰</time>
+          <h3>把通勤与加班压缩在同一周</h3>
+          <p>高峰期的策略是“集中”而非“硬扛”：能合并的会议合并，能提前交的稿提前交，把连续休息的几天完整留出来给身体。</p>
+        </div>
+        <div class="item">
+          <time datetime="2027-03-01">2027-03-01 · 春季调岗窗口</time>
+          <h3>想换方向的人，这时候开始投递</h3>
+          <p>三月前后岗位流动变快，可怜的社畜如果打算换岗或跳槽，最好在一月就把作品集与简历整理好，别等情绪上来才临时准备。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题：可怜的社畜最想知道的几件事</h2>
+        <p>点击问题即可展开答案。如果这里没有你想问的，可以到投稿入口给我们留言。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>加班到很晚，第二天还要早起，怎么办？</summary>
+          <div class="ans">优先保证五小时的核心睡眠，不要用压缩睡眠去换取“再多做一点”。睡前半小时关掉工作群消息提醒，把第二天要做的三件事写在纸上就睡。可怜的社畜真正需要的不是熬得更久，而是第二天还能正常运转。</div>
+        </details>
+        <details>
+          <summary>领导总在晚上发消息，怎么回才不伤关系？</summary>
+          <div class="ans">先回应“收到”，再补充可执行时间，例如“明早九点前给您完整版本”。一次两次这样回复，边界就会被慢慢承认。长期无效的深夜消息，可以协同同事一起把沟通窗口固定下来，而不是只靠个人硬扛。</div>
+        </details>
+        <details>
+          <summary>通勤时间很长，有没有必要利用起来？</summary>
+          <div class="ans">通勤不是必须用来进步的。如果精力已经很差，闭眼休息比听课更重要。如果状态尚可，选一件不消耗意志力的事：听一段播客、读十页纸书、把今天的情绪写下来。别再让可怜的社畜连路上都要给自己安排 KPI。</div>
+        </details>
+        <details>
+          <summary>如何判断自己该考虑换工作了？</summary>
+          <div class="ans">出现三个信号时值得认真评估：长期失眠或身体指标异常、连续数月没有可谈的成长、沟通方式主要以消耗情绪为主。先在离开前补齐存款与作品，再谈选择，这比一时的冲动更能让人安心。</div>
+        </details>
+        <details>
+          <summary>网站里的自救内容可以补充吗？</summary>
+          <div class="ans">可以。我们长期征集真实职场经历与可复用的减压方法，通过页面底部的投稿入口提交即可。被选用的内容会标注来源，并回赠电子版《可怜的社畜自救手册》。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行动区 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="action-strip">
+        <div>
+          <h2>把你的自救方法留给下一个可怜的社畜</h2>
+          <p>一段真实经历、一个管用的小技巧、一条通勤路线，都可能帮到正在深夜里撑着的某个人。投稿、举报不实内容、或者只是分享这份手册，都是很有价值的事。</p>
+          <div class="strip-actions">
+            <button class="btn btn-light" id="openSubmit">我要投稿</button>
+            <button class="btn btn-outline" id="copyLink">复制本页链接</button>
+            <button class="btn btn-outline" id="shareBtn">分享给同事</button>
+            <button class="btn btn-outline" id="openReport">内容举报</button>
+          </div>
+        </div>
+        <div class="strip-stat">
+          <b>3,218</b>
+          <span>本周参与自救打卡的打工人数</span>
+          <p style="font-size:.84rem;color:#cfe0ef;margin-top:.6rem">每一条合适的投稿，都会让可怜的社畜多一个好用的办法。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>可怜的社畜</h3>
+        <p>打工人生存观察站，专注职场自救实录、打工人减压指南与通勤加班生存技巧，让每一个可怜的社畜都有可以依靠的方法与同路人。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <a href="#stories">自救实录</a>
+        <a href="#guide">减压指南</a>
+        <a href="#data">数据观察</a>
+      </div>
+      <div>
+        <h3>实用入口</h3>
+        <a href="#timeline">职场日历</a>
+        <a href="#faq">常见问题</a>
+        <a href="#join">投稿入口</a>
+      </div>
+      <div>
+        <h3>联络方式</h3>
+        <a href="#join">内容投稿</a>
+        <a href="#join">内容举报</a>
+        <a href="#top">回到页面顶部</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 可怜的社畜 · 职场自救内容站</span>
+      <span>内容基于受访者体感与公开经历整理，仅作生活参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-card">
+    <h3 id="submitTitle">投稿：分享你的自救方法</h3>
+    <p>写下你的经历或技巧，我们会整理成下一篇关于可怜的社畜的内容。</p>
+    <form id="submitForm">
+      <label for="subName">署名</label>
+      <input id="subName" type="text" placeholder="可用昵称，例如：加班第 300 天">
+      <label for="subTopic">主题</label>
+      <select id="subTopic">
+        <option>通勤自救</option>
+        <option>加班管理</option>
+        <option>情绪修复</option>
+        <option>离职与转岗</option>
+      </select>
+      <label for="subBody">内容</label>
+      <textarea id="subBody" placeholder="150 字以内，说说你的方法和结果"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-close="submitModal">取消</button>
+        <button type="submit" class="btn btn-primary">提交投稿</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 举报弹窗 -->
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-card">
+    <h3 id="reportTitle">内容举报</h3>
+    <p>如果发现内容失实、涉及隐私或带来误导，请告诉我们，我们会在 48 小时内复查。</p>
+    <form id="reportForm">
+      <label for="reportType">举报类型</label>
+      <select id="reportType">
+        <option>内容失实</option>
+        <option>涉及个人隐私</option>
+        <option>疑似广告推广</option>
+        <option>其他问题</option>
+      </select>
+      <label for="reportBody">补充说明</label>
+      <textarea id="reportBody" placeholder="请描述具体位置与问题，例如：第三条故事中的时间与事实不符"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" data-close="reportModal">取消</button>
+        <button type="submit" class="btn btn-primary">提交举报</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.kelian-desheuji.example/#website",
+      "url":"https://www.kelian-desheuji.example/",
+      "name":"可怜的社畜",
+      "description":"打工人生存观察站，提供职场自救实录、打工人减压指南与通勤加班生存技巧。",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.kelian-desheuji.example/#brand"}
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://www.kelian-desheuji.example/#brand",
+      "name":"可怜的社畜",
+      "description":"面向职场人群的自救记录与减压指南内容品牌"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"加班到很晚，第二天还要早起，怎么办？","acceptedAnswer":{"@type":"Answer","text":"优先保证五小时核心睡眠，睡前半小时关闭工作消息提醒，把第二天要做的三件事写下来。"}},
+        {"@type":"Question","name":"领导总在晚上发消息，怎么回才不伤关系？","acceptedAnswer":{"@type":"Answer","text":"先回应收到，再给出可执行时间，用稳定的回应方式让边界被逐步承认。"}},
+        {"@type":"Question","name":"如何判断自己该考虑换工作了？","acceptedAnswer":{"@type":"Answer","text":"长期失眠或身体异常、连续数月没有成长、沟通以消耗情绪为主，是需要认真评估的三个信号。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if (e.target.tagName === 'A') {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + window.innerHeight * 0.32;
+    var idx = -1;
+    sections.forEach(function(sec, i){ if (sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+    document.getElementById('toTop').classList.toggle('show', window.scrollY > 520);
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  window.addEventListener('load', syncNav);
+  syncNav();
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 故事筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var stories = Array.prototype.slice.call(document.querySelectorAll('.story'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+  var total = stories.length;
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    stories.forEach(function(story){
+      var tags = story.getAttribute('data-tags') || '';
+      var title = (story.getAttribute('data-title') || '') + ' ' + story.textContent;
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = !q || title.toLowerCase().indexOf(q) !== -1;
+      var visible = matchTag && matchQuery;
+      story.style.display = visible ? '' : 'none';
+      if (visible) shown++;
+    });
+    var label = activeFilter === 'all' ? '全部' : activeFilter;
+    if (shown === 0) {
+      resultNote.textContent = '没有找到匹配「' + (q || label) + '」的记录，试试换一个关键词。';
+    } else {
+      resultNote.textContent = '共 ' + total + ' 条记录，当前显示 ' + shown + ' 条（筛选：' + label + (q ? '，关键词：' + q : '') + '）';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var span = btn.querySelector('span');
+      var liked = btn.classList.toggle('liked');
+      if (liked) {
+        span.textContent = base + 1;
+        btn.setAttribute('aria-label','取消点赞');
+      } else {
+        span.textContent = base;
+        btn.setAttribute('aria-label','点赞');
+      }
+      showToast(liked ? '已点赞，这条自救记录被更多人看到' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的社畜自救清单' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    var done = false;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以发给同事了');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done = true; } catch(e){}
+      document.body.removeChild(ta);
+      showToast(done ? '链接已复制，可以发给同事了' : '复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if (navigator.share) {
+      navigator.share({
+        title: document.title,
+        text: '可怜的社畜自救实录与减压指南',
+        url: window.location.href
+      }).then(function(){ showToast('分享完成'); }).catch(function(){ showToast('已取消分享'); });
+    } else {
+      showToast('请复制本页链接后发送给同事或朋友');
+    }
+  });
+
+  /* 弹窗通用 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var f = m.querySelector('input, select, textarea, button');
+    if (f) setTimeout(function(){ f.focus(); }, 60);
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){ if (e.target === m) m.classList.remove('show'); });
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var body = document.getElementById('subBody');
+    if (body.value.trim().length < 10) {
+      showToast('内容太短了，至少写 10 个字再提交');
+      body.focus();
+      return;
+    }
+    closeModal('submitModal');
+    this.reset();
+    showToast('投稿已收到，感谢你为可怜的社畜留下一条方法');
+  });
+
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('reportModal');
+    this.reset();
+    showToast('举报已提交，我们会在 48 小时内复查');
+  });
+})();
+</script>
+</body>
+</html>
